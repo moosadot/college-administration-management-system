@@ -13,7 +13,7 @@ A PHP and MySQL-based web application developed to automate and simplify academi
 
 ## 📌 About the Project
 
-The **College Administration Manager (CAM)** is a centralized web-based platform for managing all key college operations — from student records and faculty details to examination hall allocation, seating arrangements, and marks management. It features **role-based access** for three user types: Admin, Faculty, and Student.
+The **College Administration Manager ** is a centralized web-based platform for managing all key college operations — from student records and faculty details to examination hall allocation, seating arrangements, and marks management. It features **role-based access** for three user types: Admin, Faculty, and Student.
 
 ---
 
